@@ -89,3 +89,7 @@ tr.done td:first-child a { font-weight: 600; }
 /* passages missing from the Ben-Yehuda text, added from Kaminka 1899 */
 .blk.supp { border-left: 3px solid var(--rule, #ccc); padding-left: 6px; }
 .supp-label { margin: .6em 0 .2em; font: .78rem system-ui, sans-serif; color: var(--muted); }
+
+/* home page: the contents list is styled by the shared os.css (.os-toc) */
+header.home { max-width: 760px; }
+.about-link { margin: 4px 0 18px; font-size: .95rem; }

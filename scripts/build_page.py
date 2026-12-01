@@ -261,35 +261,37 @@ Each line number is a link to that line.
     return n
 
 
+def short_title(subject):
+    """A gate's subject cut to its first clause, for the contents list (the full subject is on the gate's page)."""
+    s = re.split(r":|;| — |, with |, and the |, which ", subject)[0].strip()
+    if len(s) > 85:
+        cut = s.find(",", 40)
+        s = s[:cut] if cut > 30 else s[:85].rsplit(" ", 1)[0] + "…"
+    return s
+
+
 def index_page(counts):
-    def row(k):
-        name = "Introduction" if k == 0 else str(k)
-        if k in GATES:
-            return (f'<tr class="done"><td><a href="gate-{k:02d}.html">{name}</a></td><td><a href="gate-{k:02d}.html">{e(GATES[k][1])}</a></td>'
-                    f'<td>{counts[k]} lines</td></tr>')
-        sub = f'<span lang="he" dir="rtl">{e(BY[k][1])}</span>' if k in BY and BY[k][1] else ""
-        return f'<tr><td>{name}</td><td>{sub}</td><td>Not started</td></tr>'
-    rows = "\n".join(row(k) for k in range(51))
-    first = min(GATES)  # 0 = the introduction
-    page = HEAD.format(title="Judah al-Ḥarizi, Taḥkemoni: Hebrew and English") + f"""<header>
+    """Home page: title, one line, "About the book", the shared contents list (openseforim-site/tools/toc.py),
+    then the edition notes folded."""
+    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+    import toc
+    items = [{"href": f"gate-{k:02d}.html", "n": "" if k == 0 else k,
+              "title": "Introduction" if k == 0 else e(short_title(GATES[k][1]))} for k in sorted(GATES)]
+    todo = [k for k in range(51) if k not in GATES]
+    contents = toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
+                          note=f"Not yet translated: gates {', '.join(map(str, todo))}." if todo else None)
+    page = HEAD.format(title="Judah al-Ḥarizi, Taḥkemoni: Hebrew and English") + f"""<header class="home">
 <h1>Judah al-Ḥarizi, <i>Taḥkemoni</i></h1>
-<p class="sub">The Hebrew maqamat, with an English translation line by line · <span lang="he" dir="rtl">ספר תחכמוני</span></p>
+<p class="sub">Fifty Hebrew maqamat, with an English translation line by line · <span lang="he" dir="rtl">ספר תחכמוני</span></p>
+</header>
+<article>
+<p class="about-link"><a href="background.html">About the book →</a></p>
+{contents}
+
+<details class="os-edition"><summary>About this edition: the work, the method, the Hebrew text, other translations</summary>
 <p class="meta">Judah al-Ḥarizi (about 1165 – 1225) wrote the <i>Taḥkemoni</i>, fifty gates of Hebrew rhymed prose with poems set
 into it. The narrator, Heman the Ezrahite, meets again and again the wandering poet Ḥever the Kenite. The book was the model for
 Immanuel of Rome's <a href="/immanuel/"><i>Maḥberot</i></a>. This site shows the Hebrew and the English side by side, one row for each line.</p>
-</header>
-<article>
-<h2>Gates</h2>
-<div class="tablewrap">
-<table>
-<tr><th>Gate</th><th>Subject</th><th>Status</th></tr>
-{rows}
-</table>
-</div>
-<a class="cta" href="gate-{first:02d}.html">Read the {e(GATES[first][0])}, side by side →</a>
-<p><b><a href="background.html">Background for the reader</a></b>: al-Ḥarizi's life and travels, what a maqama is, the
-biblical inlay (<i>shibbutz</i>), how the fifty gates are built, the world of the book, the editions, and how to read
-this one, with a list of further reading.</p>
 
 <h2>Method</h2>
 <ul>
@@ -317,6 +319,7 @@ this one, with a list of further reading.</p>
 <li>German: S. I. Kaempf, the first maqamat (Berlin, 1845), <a href="https://archive.org/details/dieerstenmakamen00juda">scan</a>.</li>
 </ul>
 <p>So the value here is an open Hebrew text with an open, line-aligned translation, not a first translation. This list can be incomplete.</p>
+</details>
 </article>
 </body>
 </html>
