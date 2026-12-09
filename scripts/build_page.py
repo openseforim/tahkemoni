@@ -285,7 +285,7 @@ def index_page(counts):
 <p class="sub">Fifty Hebrew maqamat, with an English translation line by line · <span lang="he" dir="rtl">ספר תחכמוני</span></p>
 </header>
 <article>
-<p class="about-link"><a href="background.html">About the book →</a></p>
+<p class="about-link"><a href="background.html">Background for the reader →</a></p>
 {contents}
 
 <details class="os-edition"><summary>About this edition: the work, the method, the Hebrew text, other translations</summary>
