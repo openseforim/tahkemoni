@@ -1,6 +1,6 @@
-"""Build the side-by-side page for one gate of the Taḥkemoni, and the index page.
+"""Build the reader: the side-by-side page of every gate in GATES, the index page and the background page.
 
-Usage: py -3.13 scripts/build_page.py 40 "The Fortieth Gate" "The pen and the sword: which is more needed"
+Usage: py -3.13 scripts/build_page.py        (no arguments: all pages; a new gate is a new line in GATES)
 
 Inputs (in data/):
   gate-NN.he.json     from extract_hebrew.py (blocks with kind and lines)
@@ -8,6 +8,7 @@ Inputs (in data/):
                       a verse line has its two halves split by " / "
   gate-NN.notes.json  notes for the marks "⚠n"
 Output: docs/gate-NN.html, then docs/index.html (from GATES below).
+The parts that the verse readers share are in openseforim-site/tools/oslib.py ("line-aligned readers").
 The script stops if the English and Hebrew block or line counts do not agree.
 """
 import html
@@ -19,6 +20,9 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 e = html.escape
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+HEAD, read_english = oslib.HEAD_LINES, oslib.read_lines
 
 # gates that have a page: number -> (English title, subtitle)
 GATES = {
@@ -129,40 +133,8 @@ BY = {
 }
 BYURL = "https://benyehuda.org/read/{}"
 
-HEAD = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="/assets/os.css">
-<script src="/assets/os.js" defer></script>
-</head>
-<body>
-"""
-
-
-def read_english(path):
-    blocks, cur = [], []
-    for raw in path.read_text(encoding="utf-8").split("\n"):
-        line = raw.strip()
-        if line:
-            cur.append(line)
-        elif cur:
-            blocks.append(cur)
-            cur = []
-    if cur:
-        blocks.append(cur)
-    return blocks
-
-
 def fmt_en(text):
-    text = e(text, quote=False)
-    text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
-    return re.sub(r"\s*⚠(\d+)", r'<a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
+    return oslib.fmt_warn(oslib.fmt_ref(text))
 
 
 def halves(text, fmt):
@@ -182,13 +154,8 @@ def gate_page(num, title, subtitle):
     en = read_english(ROOT / "data" / f"{stem}.en.txt")
     notes = json.loads((ROOT / "data" / f"{stem}.notes.json").read_text(encoding="utf-8"))
     hb = he["blocks"]
-    bad = len(hb) != len(en)
-    if bad:
-        print(f"block count: Hebrew {len(hb)}, English {len(en)}")
+    bad = oslib.count_check([h["lines"] for h in hb], en)
     for i, (h, x) in enumerate(zip(hb, en)):
-        if len(h["lines"]) != len(x):
-            bad = True
-            print(f"block {i}: Hebrew {len(h['lines'])} lines, English {len(x)} lines: {x[0][:50]}")
         for j, (hl, xl) in enumerate(zip(h["lines"], x)):
             if (" / " in hl) != (" / " in xl):
                 bad = True
@@ -207,9 +174,7 @@ def gate_page(num, title, subtitle):
                         f'<p class="en">{halves(xl, fmt_en)}</p>'
                         f'<p class="he" lang="he" dir="rtl">{halves(hl, lambda s: e(s, quote=False))}</p></div>')
         rows.append("</section>")
-    note_rows = "\n".join(
-        f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
-        f' — {e(v["note"], quote=False)}</li>' for k, v in notes.items())
+    note_rows = oslib.warn_rows(notes)
     if he.get("source_id"):
         srclink = (f'<p class="srclink"><a href="{BYURL.format(he["source_id"])}">'
                    f'{"The introduction" if num == 0 else f"Gate {num}"} on Project Ben-Yehuda ↗</a></p>')
@@ -221,12 +186,8 @@ def gate_page(num, title, subtitle):
                    f'Kaminka\'s edition (Warsaw 1899) on archive.org ↗</a></p>')
         srcnote = (f"Hebrew text: {e(he.get('source', 'Kaminka 1899'))}, unvocalized, transcribed from the scan; this gate "
                    f"is not on Project Ben-Yehuda.")
-    keys = sorted(GATES)
-    i = keys.index(num)
     label = lambda k: "Introduction" if k == 0 else f"Gate {k}"
-    prev = f'<a href="gate-{keys[i - 1]:02d}.html" rel="prev">← {label(keys[i - 1])}</a>' if i > 0 else ""
-    nxt = f'<a href="gate-{keys[i + 1]:02d}.html" rel="next">{label(keys[i + 1])} →</a>' if i + 1 < len(keys) else ""
-    pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
+    pn = oslib.pager(sorted(GATES), num, lambda k: f"gate-{k:02d}.html", label)
     page = HEAD.format(title=f"{e(title)} — al-Ḥarizi, Taḥkemoni") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Gates"><span><a href="index.html">All gates</a> · {label(num)}</span>{pn}</nav>
 <p class="title-he" lang="he" dir="rtl">{e(he["title"])}</p>
@@ -273,13 +234,10 @@ def short_title(subject):
 def index_page(counts):
     """Home page: title, one line, "About the book", the shared contents list (openseforim-site/tools/toc.py),
     then the edition notes folded."""
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
     items = [{"href": f"gate-{k:02d}.html", "n": "" if k == 0 else k,
               "title": "Introduction" if k == 0 else e(short_title(GATES[k][1]))} for k in sorted(GATES)]
     todo = [k for k in range(51) if k not in GATES]
-    contents = toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
-                          note=f"Not yet translated: gates {', '.join(map(str, todo))}." if todo else None)
+    contents = oslib.toc_flat(items, f"Not yet translated: gates {', '.join(map(str, todo))}." if todo else None)
     page = HEAD.format(title="Judah al-Ḥarizi, Taḥkemoni: Hebrew and English") + f"""<header class="home">
 <h1>Judah al-Ḥarizi, <i>Taḥkemoni</i></h1>
 <p class="sub">Fifty Hebrew maqamat, with an English translation line by line · <span lang="he" dir="rtl">ספר תחכמוני</span></p>
@@ -330,25 +288,9 @@ Immanuel of Rome's <a href="/immanuel/"><i>Maḥberot</i></a>. This site shows t
 
 def background_page():
     """docs/background.html from BACKGROUND.md (a general background note for readers)."""
-    import markdown
-    md = (ROOT / "BACKGROUND.md").read_text(encoding="utf-8")
-    md = re.sub(r"^# .*\n", "", md, count=1)
-    body = markdown.markdown(md, extensions=["extra"])
-    page = HEAD.format(title="Background for the reader — al-Ḥarizi, Taḥkemoni") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Gates"><span><a href="index.html">All gates</a> · Background</span></nav>
-<p class="title-he" lang="he" dir="rtl">ספר תחכמוני</p>
-<h1>Background for the reader</h1>
-<p class="sub">Judah al-Ḥarizi and his <i>Taḥkemoni</i>: the author, the form, the world of the book, and the editions</p>
-</header>
-<article class="bgnote">
-{body}
-</article>
-<footer><nav class="crumb foot" aria-label="Gates"><span><a href="index.html">All gates</a></span></nav></footer>
-</body>
-</html>
-"""
-    (ROOT / "docs" / "background.html").write_text(page, encoding="utf-8")
-    print("wrote docs/background.html")
+    oslib.background_lines(ROOT, ROOT / "docs", "al-Ḥarizi, Taḥkemoni", "ספר תחכמוני",
+                           "Judah al-Ḥarizi and his <i>Taḥkemoni</i>: the author, the form, the world of the book, "
+                           "and the editions", units="Gates")
 
 
 def main():
@@ -360,9 +302,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    # Open Seforim post-build: canonical and social tags, early display script, lang, CSS/JS version stamps
-    import subprocess
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    if not tool.exists():
-        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
-    subprocess.run([sys.executable, str(tool), "tahkemoni", str(ROOT / "docs")], check=True)
+    oslib.postbuild("tahkemoni", ROOT / "docs")  # head tags, footer, downloads
