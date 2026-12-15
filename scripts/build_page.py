@@ -8,7 +8,7 @@ Inputs (in data/):
                       a verse line has its two halves split by " / "
   gate-NN.notes.json  notes for the marks "⚠n"
 Output: docs/gate-NN.html, then docs/index.html (from GATES below).
-The parts that the verse readers share are in openseforim-site/tools/oslib.py ("line-aligned readers").
+The parts that the verse readers share are in the build kit, oskit.oslib (openseforim/kit) ("line-aligned readers").
 The script stops if the English and Hebrew block or line counts do not agree.
 """
 import html
@@ -20,8 +20,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 e = html.escape
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD, read_english = oslib.HEAD_LINES, oslib.read_lines
 
 # gates that have a page: number -> (English title, subtitle)
@@ -232,7 +231,7 @@ def short_title(subject):
 
 
 def index_page(counts):
-    """Home page: title, one line, "About the book", the shared contents list (openseforim-site/tools/toc.py),
+    """Home page: title, one line, "About the book", the shared contents list (oskit.toc, the build kit),
     then the edition notes folded."""
     items = [{"href": f"gate-{k:02d}.html", "n": "" if k == 0 else k,
               "title": "Introduction" if k == 0 else e(short_title(GATES[k][1]))} for k in sorted(GATES)]
