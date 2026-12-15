@@ -1,15 +1,17 @@
 # Judah al-Ḥarizi, *Taḥkemoni*: Hebrew and English, line by line
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` is not committed. To preview locally: `py -3.13 scripts/build_page.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/tahkemoni/>
-
-Cite as: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24458135.svg)](https://doi.org/10.5281/zenodo.24458135) (Zenodo; this DOI always points to the newest release)
-
 Judah al-Ḥarizi (about 1165 – 1225) wrote the *Taḥkemoni*, fifty gates (maqamat) of Hebrew rhymed prose with
 poems set into it. It was the model for Immanuel of Rome's *Maḥberot*
 ([openseforim/immanuel](https://github.com/openseforim/immanuel)). This repository holds a line-aligned Hebrew and
 English text and the scripts that build the side-by-side pages.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/tahkemoni](https://openseforim.org/tahkemoni/)**
+
+- **Status:** Complete · introduction and 50 gates
+- **Cite:** Judah al-Ḥarizi, *Taḥkemoni*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/tahkemoni/>. DOI: [10.5281/zenodo.24458135](https://doi.org/10.5281/zenodo.24458135)
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/tahkemoni/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -73,3 +75,7 @@ The English is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 The English translation, the notes, the aligned text files and the build scripts:
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `LICENSE`), © 2026 Ezra Brand. The Hebrew text
 is as published by Project Ben-Yehuda, in its public-domain collection.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` is not committed. To preview locally: `py -3.13 scripts/build_page.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
