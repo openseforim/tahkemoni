@@ -1,3 +1,6 @@
 source/
 __pycache__/
 logs/
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/*.html
