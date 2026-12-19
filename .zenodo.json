@@ -2,7 +2,7 @@
   "title": "Judah al-Ḥarizi, Taḥkemoni: reading edition with English translation",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>The Hebrew maqamat that were the model for Immanuel's Maḥberot, with an English translation line by line: the introduction and all fifty gates.</p><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line.</p><p>Read online: <a href=\"https://openseforim.org/tahkemoni/\">https://openseforim.org/tahkemoni/</a></p>",
+  "description": "<p>The Hebrew maqamat that were the model for Immanuel's Maḥberot, with an English translation line by line: the introduction and all fifty gates.</p><p>Line-aligned Hebrew and English, one English line for each rhyme unit or verse line.</p><p>Language: Hebrew text with an English translation (ISO 639-3: heb, eng).</p><p>Read online: <a href=\"https://openseforim.org/tahkemoni/\">https://openseforim.org/tahkemoni/</a></p>",
   "creators": [
     {
       "name": "Brand, Ezra"
@@ -15,7 +15,12 @@
     "Hebrew",
     "digital humanities",
     "translation",
-    "digital edition"
+    "digital edition",
+    "Judah al-Harizi",
+    "maqama",
+    "rhymed prose",
+    "medieval Hebrew literature",
+    "Sephardic poetry"
   ],
   "language": "eng",
   "related_identifiers": [
