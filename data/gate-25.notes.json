@@ -1,9 +1,42 @@
 {
- "1": {"he": "וּמַרְאֵה עֵינַיו עַל שֵׂכֶל רַעְיוֹנָיו הוֹלֵךְ רָכִיל", "note": "\"Going about as a talebearer\" (Lev 19:16, Prov 11:13) is turned to a good sense: his appearance gave away the wisdom inside him."},
- "2": {"he": "וְיֵצֵא חוֹצֵץ", "note": "From Prov 30:27, of the locusts that \"go forth in ranks\" (חֹצֵץ). Here it may mean that the hawk goes forth dividing the air; the sense is not certain. The word rhymes with נֵץ \"hawk\" and מִתְנוֹצֵץ \"glittering\"."},
- "3": {"he": "וְרוֹדֵף וְקוֹרֵא. כַּאֲשֶׁר יִרְדֹּף הַקּוֹרֵא", "note": "A pun on 1 Sam 26:20: קוֹרֵא is both \"one who calls out\" and the partridge (קֹרֵא) that is hunted on the mountains."},
- "4": {"he": "מִשְׁתַּקְשֶׁקֶת", "note": "From Nah 2:5 יִשְׁתַּקְשְׁקוּן (the chariots \"rush to and fro\"); here of the doe's playful running with her young."},
- "5": {"he": "וּבָא מִבּוֹא", "note": "Literally \"and came from an entry\" (compare Ezek 46:8-9). Perhaps: he came in by the way into the cave. The sense is not certain."},
- "6": {"he": "וְיֶחֶרְדוּ בָנִים מִיָּם", "note": "Hos 11:10. In Hosea מִיָּם means \"from the west\" (from the sea); here the \"children\" are the young of the gazelles."},
- "7": {"he": "כִּלְבָאִים", "note": "\"Like lions\" (כִּלְבָאִים) sounds almost the same as כְּלָבִים \"hounds\"."}
+ "1": {
+  "he": "וּמַרְאֵה עֵינַיו עַל שֵׂכֶל רַעְיוֹנָיו הוֹלֵךְ רָכִיל",
+  "note": "\"Going about telling tales\" (Lev 19:16, Prov 11:13) is turned to a good sense: his appearance gave away the wisdom inside him."
+ },
+ "2": {
+  "he": "וְשַׁעֲטַת",
+  "note": "The source text (Project Ben-Yehuda) has וְשַׁאֲטַת. Corrected to וְשַׁעֲטַת, 'and the stamping of', the word in the editions of Lagarde (1883) and Kaminka (1899) and in Jer 47:3."
+ },
+ "3": {
+  "he": "וְיֵצֵא חוֹצֵץ",
+  "note": "From Prov 30:27, of the locusts that \"go forth in ranks\" (חֹצֵץ). Here it may mean that the hawk goes forth dividing the air; the sense is not certain. The word rhymes with נֵץ \"hawk\" and מִתְנוֹצֵץ \"glittering\"."
+ },
+ "4": {
+  "he": "וְרוֹדֵף וְקוֹרֵא. כַּאֲשֶׁר יִרְדֹּף הַקּוֹרֵא",
+  "note": "A pun on 1 Sam 26:20: קוֹרֵא is both \"one who calls out\" and the partridge (קֹרֵא) that is hunted on the mountains."
+ },
+ "5": {
+  "he": "מִשְׁתַּקְשֶׁקֶת",
+  "note": "From Nah 2:5 יִשְׁתַּקְשְׁקוּן (the chariots \"rush to and fro\"); here of the doe's playful running with her young."
+ },
+ "6": {
+  "he": "וּבָא מִבּוֹא",
+  "note": "The words are those of Gen 24:62, where Isaac \"came from the way of\" (בָּא מִבּוֹא) Beer-lahai-roi. Here no place is named, and the words seem to say only that the hunter came up; Gate 46 uses them in the same way of Ḥever's arrival. The exact sense is not certain."
+ },
+ "7": {
+  "he": "וְיֶחֶרְדוּ בָנִים מִיָּם",
+  "note": "Hos 11:10. In Hosea מִיָּם means \"from the west\" (from the sea); here the \"children\" are the young of the gazelles."
+ },
+ "8": {
+  "he": "כִּלְבָאִים",
+  "note": "\"Like lions\" (כִּלְבָאִים) sounds almost the same as כְּלָבִים \"hounds\"."
+ },
+ "9": {
+  "he": "נוֹשֵׁךְ, וְזֶה מוֹשֵׁךְ",
+  "note": "The source text (Project Ben-Yehuda) lacks the words וְזֶה מוֹשֵׁךְ, 'and that one dragged', which rhyme with נוֹשֵׁךְ, 'bit'. Restored from the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "10": {
+  "he": "וּבְאַחֲרִיתָם כְּמוֹת",
+  "note": "The source text (Project Ben-Yehuda) lacks the word כְּמוֹת, 'as the death of'. Restored from the editions of Lagarde (1883) and Kaminka (1899); the words are those of Eccl 3:19."
+ }
 }
