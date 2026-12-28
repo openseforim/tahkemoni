@@ -1,93 +1,133 @@
 {
  "1": {
+  "he": "הַנְּדוֹד",
+  "note": "The source text (Project Ben-Yehuda) has הַגְדוּד, 'the troop'. Corrected to הַנְּדוֹד, 'wandering', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "2": {
   "he": "וּבִזְהַב הַחֵשֶׁק מְחֻשָׁקִים",
   "note": "Exod 27:17: the pillars are \"banded\" (חֲשֻׁקִים) with silver. The word plays on חֵשֶׁק, \"desire\". The same phrase comes back for Ibn al-Muʿallim."
  },
- "2": {
+ "3": {
   "he": "בְּכִכַּר מַעֲבֵה הַלֵב יְצוּקִים",
   "note": "1 Kgs 7:46: Solomon cast the bronze vessels \"in the plain of the Jordan, in the clay ground\" (בְּמַעֲבֵה הָאֲדָמָה). Here \"the heart\" takes the place of the ground. The exact sense is uncertain."
  },
- "3": {
+ "4": {
   "he": "וְיָּבֹא גַם הַנִּצָּב אַחַר הַלַּהַב",
   "note": "Judg 3:22: the hilt of Ehud's sword went in after the blade. Here the carver comes in after the knife. לַהַב is both \"blade\" and \"flame\", so also \"after the fire\" of the roast."
  },
- "4": {
+ "5": {
   "he": "אֲשֶׁר חֹם הָאֵשׁ הֶאֱדִיבָם",
   "note": "In the Bible הֶאֱדִיב is \"to grieve, make pine\" (1 Sam 2:33). Possibly also a play on אָדֹם, \"red\": the fire browned them."
  },
- "5": {
-  "he": "וְשִׁנָּיו. אֲזֵנָיו",
-  "note": "Literally \"his ears\". Onkelos renders עַל אֲזֵנֶךָ (Deut 23:14) as \"on your weapon\", and this is read so here."
- },
  "6": {
+  "he": "וְשִׁנָּיו. אֲזֵנָיו",
+  "note": "The word is that of Deut 23:14 (עַל אֲזֵנֶךָ), 'tool' or 'weapon'; Onkelos translates it there 'your weapon' (זינך). Only the vowels tell it from 'his ears'."
+ },
+ "7": {
   "he": "וְיָּמוּתוּ גַם שְׁנֵיהֶם מַחְלוֹן וְכִילְיוֹן",
   "note": "Ruth 1:5. The names of Naomi's sons, Mahlon and Chilion, are the two words of the line before: מַחֲלוֹן \"sickness\" and כִּלָּיוֹן \"failing\". His eating put an end to both."
  },
- "7": {
-  "he": "בִּמְחֻבָּר וּמְפֹרָד",
-  "note": "Literally \"in the joined and the separated\". Perhaps poems in rhyme against prose, or strophic poems against single verses. Uncertain."
- },
  "8": {
+  "he": "בִּמְחֻבָּר וּמְפֹרָד",
+  "note": "Literally \"in the joined and the separated\". Perhaps poems in rhyme against prose, or strophic poems against single verses. The proem of the book has the same pair. Uncertain."
+ },
+ "9": {
   "he": "כִּי אֵין כְּשִׁירֵי שְׁלֹמֹה חֲזָקִים",
   "note": "Solomon ibn Gabirol, praised at length further on."
  },
- "9": {
+ "10": {
   "he": "ר' יוֹסֵף בֶּן שַׁטְנַאש",
   "note": "Joseph ibn Abitur, called Ibn Shatanash (Satanas)."
  },
- "10": {
+ "11": {
   "he": "ר' מֹשֶׁה הַכֹּהֵן",
   "note": "Probably Moses ha-Kohen ibn Gikatilla (11th century). He is not named again in the survey below. Uncertain."
  },
- "11": {
+ "12": {
   "he": "בֶן בָּרוּךְ",
   "note": "Probably Isaac ben Baruch ibn Albalia (11th century). The survey below calls him \"the master Baruch\". Uncertain."
  },
- "12": {
+ "13": {
   "he": "רַבִּי אֲדוֹנִים",
   "note": "Adonim was the Hebrew name of Dunash ben Labrat, but Dunash is named separately among the early poets. So perhaps another poet of this name. Uncertain."
  },
- "13": {
-  "he": "רַבִּי מֹשֶה בֶּן שַׁשָּׁת",
-  "note": "The survey below has \"Rabbi Joseph ibn Sheshet\". Both names are kept as the edition prints them."
- },
  "14": {
+  "he": "רַבִּי מֹשֶה בֶּן שַׁשָּׁת",
+  "note": "The survey below has \"Rabbi Joseph ibn Sheshet\". Both names are kept as the source text prints them; Kaminka's edition (1899) has Joseph in both places."
+ },
+ "15": {
   "he": "בֶן רְאוּבֵן מִצְּבָא רוֹם עֲשׁוּקִים",
   "note": "Isaac ben Reuben of Barcelona, author of azharot on the commandments (see below). עֲשׁוּקִים is usually \"oppressed, robbed\": perhaps poems taken by force from the heavenly host. Uncertain."
  },
- "15": {
+ "16": {
   "he": "רַבִּי אַבְרָהָם אַלְחֲרִיזִי",
   "note": "Not otherwise known. Perhaps a relative of the author."
  },
- "16": {
+ "17": {
+  "he": "וְהַמְחַטֵּא אוֹתָהּ יֹאכְלֶנָּה",
+  "note": "In the verse, the priest who offers the sin offering eats it. חַטָּאת is both 'sin offering' and 'sin': here the sinner must eat his own sin."
+ },
+ "18": {
+  "he": "וְלֹא נִקְּבוּ בְשֵׁמוֹת",
+  "note": "A play on words: נִקְּבוּ is 'were named', as in the verse, and also 'were pierced', the opposite of 'closed'."
+ },
+ "19": {
+  "he": "וְהָיוּ שִׁירָיו נְגִידִים",
+  "note": "Nagid is 'prince'. Many of the praises that follow play on the poet's name in the same way: Taqana and מְתֻקָּנִים, 'set right'; Adonim and אֲדָנִים, 'sockets'; Baruch, 'blessed'; Moses and מוֹשֶׁה, 'draws out'; al-Tabban and מַתְבֵּן, 'straw'; al-Ḥarizi and חֲרוּזִים, 'beads' and also 'rhymes'; Ezra and עֶזְרָה, 'help'; Barzel, 'iron'; Ṣaddiq, 'righteous'."
+ },
+ "20": {
+  "he": "אֲבִי הַשִׁירָה הַיְּתוֹמָה",
+  "note": "An 'orphan' poem is one that has no equal, as the lines below say. The father of an orphan is a play on words."
+ },
+ "21": {
+  "he": "הֲלִצְבִי חֵן",
+  "note": "The source text (Project Ben-Yehuda) has הֵן. Corrected to חֵן, 'grace', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "22": {
   "he": "וְשִׁירֵי רַבִּי שְׁלֹמֹה הַקָּטָן",
   "note": "Solomon ibn Gabirol, who signs his poems \"Solomon ha-Katan\" (the Small). The next lines play on קָטָן: יִקְטָן, Joktan, \"the small one shall become a thousand\"."
  },
- "17": {
+ "23": {
+  "he": "כְּהִדּוּשׁ מַתְבֵּן",
+  "note": "The source text (Project Ben-Yehuda) has כְּחִידוּש, 'as a renewal'. Corrected to כְּהִדּוּשׁ, 'as is threshed', the word in the editions of Lagarde (1883) and Kaminka (1899), and in the verse."
+ },
+ "24": {
+  "he": "כָּהֶם לֹא רָאוּ",
+  "note": "The source text (Project Ben-Yehuda) has בָּהֶם, 'in them'. Corrected to כָּהֶם, 'like them', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "25": {
   "he": "וּפָשַׁט אֶת בְּגָדָיו וְלָבַשׁ בְּגָדִים אֲחֵרִים",
   "note": "Lev 6:4, the priest changing his garments. Isaac ibn Ezra is reported to have converted to Islam in Baghdad."
  },
- "18": {
+ "26": {
   "he": "הִפְלִיא נַבְלוּת וְהִמְרִיץ",
   "note": "The son is Samuel ibn Abbas (al-Samawʾal al-Maghribi), who converted to Islam and wrote a polemic against Judaism. הִמְרִיץ is read from נִמְרָץ \"grievous\" (1 Kgs 2:8); the exact sense is uncertain."
  },
- "19": {
+ "27": {
+  "he": "לִוְיַת חֵן",
+  "note": "The name Levi and לִוְיַת, 'wreath', sound alike. The poem below adds נִלְוָה, 'joined'."
+ },
+ "28": {
   "he": "יוֹשֵׁב בְּשֶׁבֶת תַּחְכְּמוֹנִי",
   "note": "2 Sam 23:8, David's first hero, \"Josheb-basshebeth a Taḥkemonite, that is Adino the Eznite\". The title of the book comes from this verse."
  },
- "20": {
+ "29": {
   "he": "סָף אָסָף וְאָזְלַת יַד יְדּותוּן",
   "note": "Asaph, Jeduthun and the sons of Korah are the psalmists of the Psalter. סָף אָסָף is a sound play: \"Asaph comes to an end\" (סוּף)."
  },
- "21": {
+ "30": {
+  "he": "וְאִם זָרַח",
+  "note": "The source text (Project Ben-Yehuda) has וְיוֹם, 'and on the day'. Corrected to וְאִם, 'and though', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "31": {
   "he": "וְאַיֵּה נְוֵה הֲדוֹמוֹ",
   "note": "Literally \"the dwelling of his footstool\" (הֲדֹם, Ps 110:1): where he lives. Uncertain."
  },
- "22": {
+ "32": {
   "he": "בְּאַלוֹן צַעֲנַנִּים",
   "note": "Judg 4:11: Ḥeber the Kenite pitched his tent \"at the oak of Zaanannim\". So the verse gives away his name before the narrator says it."
  },
- "23": {
+ "33": {
   "he": "וְיִשַׁח רֹאשׁ תְּלִי",
   "note": "תְּלִי is the celestial Dragon of medieval Hebrew astronomy (the constellation, or the nodes of the moon). In Gen 27:3 the word means \"quiver\"."
  }
