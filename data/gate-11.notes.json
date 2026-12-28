@@ -9,46 +9,58 @@
  },
  "3": {
   "he": "לנואם אלבלקע",
-  "note": "Read as Arabic li-nuwwām al-balqaʿ, \"for the sleepers of the barren land\", that is, the dead in the earth. The reading is uncertain."
+  "note": "Read as Arabic li-nuwwām al-balqaʿ, \"for the sleepers of the barren land\", that is, the dead in the earth. Wilhelm Bacher understood it in the same way (in Kaminka's edition, 1899, p. 487)."
  },
  "4": {
   "he": "סרי מנהא סהמו",
-  "note": "Read as Arabic sarā minhā sahmuhu, \"its arrow went out from them\". The referent (the poem? the words?) is not clear; the reading is uncertain."
+  "note": "Read as Arabic sarā minhā sahmu, \"an arrow went out from them\", that is, from the praises of the line before. The last letter is only the Arabic case ending, written out for the rhyme."
  },
  "5": {
   "he": "ויהדיאה אלשרקו",
-  "note": "Read as Arabic wa-yuhdīhā al-sharqu, \"and the East sends it as a gift\". Ḥarizi wrote the Taḥkemoni in the East after leaving Spain. Uncertain."
+  "note": "Read as Arabic wa-yuhdīhā al-sharqu, \"and the East sends them as a gift\". Ḥarizi wrote the Taḥkemoni in the East after leaving Spain."
  },
  "6": {
   "he": "וְנִקְרְצוּ קָרֶץ",
   "note": "Literally \"were pinched (or nipped) a pinching\"; compare Job 33:6 קֹרַצְתִּי, \"I was pinched off from clay\", and Jer 46:20 קֶרֶץ. The English keeps the image; the sense is probably that they were struck with dread. Uncertain."
  },
  "7": {
+  "he": "וְיָדַעְנוּ",
+  "note": "The source text (Project Ben-Yehuda) has וְיָעַדְנוּ, 'we appointed'. Corrected to וְיָדַעְנוּ, 'we know', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "8": {
   "he": "בִּמְפֹרָד",
   "note": "Literally \"in something separate\". It may mean a single, set-apart feat (the letter game that follows), or a composition on one theme. Uncertain."
  },
- "8": {
+ "9": {
   "he": "קְרָא בְגָרוֹן",
   "note": "The first composition: in the epistle and in the poem after it, every Hebrew word contains the letter resh (ר). The only exceptions are the frame words (\"and he answered\" here, and the lines that introduce the poem) and the word אֵל (\"God\") in the poem. The English does not imitate the constraint."
  },
- "9": {
-  "he": "וְרוֹפֵא הַחֶרֶץ",
-  "note": "חֶרֶץ is rare; it is read here from Isa 10:22 כִּלָּיוֹן חָרוּץ, \"destruction decreed\". A meaning \"cut, wound\" (from חרץ, to cut) is also possible."
- },
  "10": {
+  "he": "הַמִּשְׂרָה",
+  "note": "The source text (Project Ben-Yehuda) has הַמִּישׁוֹרָה, 'of the plain'. Corrected to הַמִּשְׂרָה, 'dominion', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "11": {
+  "he": "וְרוֹפֵא הַחֶרֶץ",
+  "note": "חֶרֶץ is rare. It is read here as \"cut, wound\", from חרץ, \"to cut\"; compare חָרוּץ in Lev 22:22, of an injured animal. It can also recall Isa 10:22 כִּלָּיוֹן חָרוּץ, \"destruction decreed\"."
+ },
+ "12": {
   "he": "רְפָאִים... רְפָאִים",
   "note": "A pun on two senses of רְפָאִים: \"shades\" of the dead (Isa 26:14), whom his favor rouses, and the \"giants\" (Deut 2:11), whom his wrath slays."
  },
- "11": {
-  "he": "יְרִימוּ צוּר וְיוֹצְרוֹ יִצְּרֵהוּ / בְּצָרָתוֹ כְּמִבְצָר מִמְּגוֹר צַר",
-  "note": "The syntax of this line is unclear. \"They exalt the Rock\" (or \"may they exalt\") and \"his Maker formed him\" may be two clauses, or \"the Rock and his Maker\" one subject. The rendering is a guess."
+ "13": {
+  "he": "יְרִימוֹ צוּר וְיוֹצְרוֹ יִצְּרֵהוּ / בְּצָרָתוֹ כְּמִבְצָר מִמְּגוֹר צַר",
+  "note": "The source text (Project Ben-Yehuda) has the vowels יְרִימוּ, \"they exalt\". Corrected to יְרִימוֹ, \"may he raise him\", as in Kaminka's edition (1899). יִצְּרֵהוּ, \"may he guard him\", plays on יוֹצְרוֹ, \"his Maker\", as in the epistle above."
  },
- "12": {
+ "14": {
   "he": "אֲצִילֵנוּ",
   "note": "The second composition: in the epistle and in the poem after it, no Hebrew word contains the letter resh. The exceptions are the frame word \"and said\" (וַיֹּאמַר), here and before the poem, and the word זִכְרוֹ (\"his fame\") in the line \"The dead heard his fame and lived\". The English does not imitate the constraint."
  },
- "13": {
+ "15": {
   "he": "חֶבֶר מְחַבֵּר",
   "note": "A pun: the name Ḥever (חֶבֶר) and מְחַבֵּר, \"composer\" (literally \"one who joins together\"). This is where the old man shows who he is."
+ },
+ "16": {
+  "he": "תִּרְקַעְנָה",
+  "note": "The source text (Project Ben-Yehuda) has תִּקְרַעְנָה, 'they rend', as in the line before. Corrected to תִּרְקַעְנָה, 'they stamp flat', the word in the editions of Lagarde (1883) and Kaminka (1899)."
  }
 }
