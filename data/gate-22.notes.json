@@ -17,7 +17,7 @@
  },
  "5": {
   "he": "וְסַהַר וְתוֹלְדוֹתָיו",
-  "note": "תולדות is \"generations, offspring\". The moon was held to rule birth and growth; \"its phases\" is also possible."
+  "note": "תולדות is \"generations, offspring\". The moon was held to rule birth and growth. The births of the moon itself, that is, the new moons, are also possible: medieval writers call the new moon תולדת הלבנה."
  },
  "6": {
   "he": "וְהַצּוֹמֵחַ וּמַזְּלוֹתָיו",
@@ -25,11 +25,11 @@
  },
  "7": {
   "he": "וּמֵיתָרָיו וְיִתְדוֹתָיו. עַל אַרְבַּע פַּעֲמוֹתָיו",
-  "note": "יתדות, \"pegs\", is the Hebrew term (as in Abraham Ibn Ezra) for the four cardinal points of a horoscope: ascendant, midheaven, descendant and lowest point. \"Chords\" (literally \"cords, strings\") are probably the lines that join them in the chart. The \"four feet\" are those of the Ark, Exod 25:12."
+  "note": "יתדות, \"pegs\", is the Hebrew term (as in Abraham Ibn Ezra) for the four cardinal points of a horoscope: ascendant, midheaven, descendant and lowest point. The \"cords\" (the word also means the chord of a circle) are probably the lines that join them in the chart. Together, cords and pegs are those of a tent, as in Isa 54:2. The \"four feet\" are those of the Ark, Exod 25:12."
  },
  "8": {
   "he": "וּמַזַּל טָלֶה",
-  "note": "The twelve signs follow in order, each with a pun or a verse: Ram (Aries), Bull (Taurus), Twins (Gemini), Crab (Cancer), Lion (Leo), Virgin (Virgo), Scales (Libra), Scorpion (Scorpio), the one who handles the bow (Sagittarius), Kid or Goat (Capricorn), Bucket (Aquarius), Fishes (Pisces)."
+  "note": "The twelve signs follow in order, each with a pun or a verse: Ram (Aries), Bull (Taurus), Twins (Gemini), Crab (Cancer), Lion (Leo), Virgin (Virgo), Scales (Libra), Scorpion (Scorpio), the one who handles the bow (Sagittarius), Kid (Capricorn, the Goat), Bucket (Aquarius), Fishes (Pisces)."
  },
  "9": {
   "he": "בַּחֲדַר לִבִּי בְעוּלָה",
@@ -48,19 +48,27 @@
   "note": "Pun: חוֹל \"sand\" and חֹל \"profane\" sound the same. \"By the sand the holy is known from the profane\"; the pun comes back in the astrologer's oath."
  },
  "13": {
+  "he": "תַבְנִיּוֹתָיו",
+  "note": "The source text (Project Ben-Yehuda) has תָכְנִיוֹתָיו, 'his measures'. Corrected to תַבְנִיּוֹתָיו, 'his figures', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "14": {
   "he": "כּוֹכְבֵי עָרֶץ",
   "note": "עֶרֶץ (literally \"might\") is a poetic name for the heavens, as the note in the Project Ben-Yehuda text explains."
  },
- "14": {
-  "he": "כִּי אֵינְכֶם יִשְׁמְעֵאלִים. וְלֹא עֲרֵלִים",
-  "note": "Ishmaelites are Muslims; the uncircumcised are Christians. So the visitors can only be Jews."
- },
  "15": {
+  "he": "כִּי אֵינְכֶם יִשְׁמְעֵאלִים. וְלֹא עֲרֵלִים",
+  "note": "\"Muslims\" is literally \"Ishmaelites\"; the uncircumcised are Christians. So the visitors can only be Jews."
+ },
+ "16": {
   "he": "וְעַל שֶׁה פְזוּרָה הֲתִמָּלֵט מִשִּׁנֵי אֲרָיוֹת",
   "note": "Jer 50:17: \"Israel is a scattered sheep; lions have driven it away\". The edition points מִשִּׁנֵי, \"from the teeth of\". The same letters can be read מִשְּׁנֵי, \"from two lions\", that is, Islam and Christendom, which the astrologer has just named."
  },
- "16": {
+ "17": {
   "he": "כִּי אִם רוּחֵנוּ בֵּין שִׁנֵּינוּ",
   "note": "Literally \"except with our breath between our teeth\": barely alive. Compare Job 13:14, \"I take my flesh in my teeth\"."
+ },
+ "18": {
+  "he": "וַיִּשְׁלַח מַלְאָךְ וַיוֹצִיאֵנוּ",
+  "note": "מלאך is both \"messenger\" and \"angel\". In the verse, Num 20:16, it is God who sends the מלאך and brings Israel out of Egypt. Here the judge sends his man to the prison, but after \"the mercy of our Creator\" the words can be heard of God too."
  }
 }
