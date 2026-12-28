@@ -4,62 +4,78 @@
   "note": "\"Guides of the perplexed\" is the title of Maimonides' Moreh Nevukhim, which al-Ḥarizi himself translated into Hebrew. Here the phrase means simply the teachers who lose their way in these crafts."
  },
  "2": {
+  "he": "הַיּוֹשֶׁבֶת",
+  "note": "The source text (Project Ben-Yehuda) has הַיּוֹשְׁבִים, 'those who sit', as in the verse. Corrected to הַיּוֹשֶׁבֶת, '(the craft) which sits', the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ },
+ "3": {
+  "he": "כְּדַרְכָּם",
+  "note": "The source text (Project Ben-Yehuda) has בְּדַרְכָּם, 'in their way'. Corrected to כְּדַרְכָּם, 'according to their way', the word in the editions of Lagarde (1883) and Kaminka (1899), and in the same phrase twice more in this gate (כְּדַרְכָּהּ)."
+ },
+ "4": {
   "he": "תָּשׁוּב הַחֲסִידָה אֲנָפָה",
   "note": "Lev 11:19 lists הַחֲסִידָה הָאֲנָפָה, the stork and the heron, side by side. חֲסִידָה also means \"pious (woman)\", as in the line before; אֲנָפָה sounds like אנף, \"be angry\". The pious woman becomes an angry one."
  },
- "3": {
+ "5": {
   "he": "וְתַחְזֹר הַתְהִלָּה תָּהֳלָה",
   "note": "A pun that cannot be carried over: תְּהִלָּה, praise, becomes תָּהֳלָה, folly or error (Job 4:18), a word with almost the same letters."
  },
- "4": {
+ "6": {
+  "he": "נֹפֶת ... תֹּפֶת",
+  "note": "A pun on two words that differ in one letter: נֹפֶת, honey from the comb, and תֹּפֶת, Topheth, the place where children were made to pass through the fire (2 Kgs 23:10)."
+ },
+ "7": {
   "he": "לָהּ שְׁנֵי פָנִים. כְּלֶחֶם הַפָּנִים",
   "note": "לֶחֶם הַפָּנִים, the showbread, is literally \"bread of the faces\". The letter has two faces, a forward one and a backward one. The next lines play on the showbread \"before the LORD\" and the showbread \"taken away from before the LORD\" (1 Sam 21:7)."
  },
- "5": {
+ "8": {
+  "he": "הַשָּׂרִים. הַצָּרִים",
+  "note": "In this line and the three after it, each title is paired with a word of blame that sounds like it: sarim and tsarim, seganim and nirganim, minzarim and zarim, ro'im and ra'im."
+ },
+ "9": {
   "he": "גְּבִירֵנוּ צִירֵנוּ",
-  "note": "The letter (lines from here to \"May our lord never perish!\") is built so that it can be read word by word from the last word to the first. Read so, each verb takes the noun that stood before it, and every praise becomes a curse. It starts: \"Our lord, forever may he perish; may his Creator not grant him grace; ... may He cut off those who know him, and help his enemies, and subdue those who love him, and exalt his adversary ... and bring low his friends ... and remove his glory ... may his light and his lamp go out ... disgrace without kindness, blemish without beauty, rebellion without piety ... he loves backslidings, loathes what is fitting, pursues riches, hates uprightness, wraps himself in folly ... head of our reproach, who ends our greatness, renews our grief, puts our joy to flight, stirs up our sighing, takes away our honour, makes great our pain (צִיר also means pang), our lord.\" The forward text is translated here; the reversed sense is only in this note."
+  "note": "The letter (lines from here to \"May our lord never perish!\") is built so that it can be read word by word from the last word to the first. Read so, each verb takes the noun that stood before it, and every praise becomes a curse. It starts: \"Our lord, forever may he perish; may his Creator not grant him grace; ... may He cut off his friends and those who know him, and help his enemies, and subdue those who love him, and exalt his adversary ... and bring low his friends ... and remove his glory ... may his light and his lamp go out ... disgrace without kindness, blemish without beauty, rebellion without piety ... he loves backsliding, loathes what is fitting, pursues riches, hates uprightness, wraps himself in baseness ... head of our reproach, who ends our greatness, renews our grief, puts our joy to flight, stirs up our sighing, takes away our honor, makes great our pain (צִיר also means pang), our lord.\" One word changes its vowels: מרעיו is מְרֵעָיו, \"those who do him harm\", forward, and מֵרֵעָיו, \"his friends\", in reverse. The forward text is translated here; the reversed sense is only in this note."
  },
- "6": {
+ "10": {
   "he": "חֶסֶד. בְּלִי חֶסֶד",
-  "note": "The same word twice: חֶסֶד is kindness, and also disgrace (Lev 20:17, Prov 14:34). Forward, \"kindness without disgrace\"; reversed, \"disgrace without kindness\"."
+  "note": "The same word twice: חֶסֶד is grace or kindness, and also disgrace (Lev 20:17, Prov 14:34). Forward, \"grace without disgrace\"; reversed, \"disgrace without grace\"."
  },
- "7": {
+ "11": {
   "he": "הַשַּׂר (פְּלוֹנִי) יוֹצְרֵהוּ יִצְּרֵהוּ",
   "note": "\"So-and-so\" (פלוני) stands for the prince's name, which the author leaves out. יִצְּרֵהוּ, \"may He guard him\", has the letters of יוֹצְרֵהוּ, \"his Maker\". In the reversed reading אַל, \"not\", from the next line comes before it: \"may his Maker not guard him\"."
  },
- "8": {
+ "12": {
   "he": "גְּבִירֵנוּ לָנֶצַח יֹאבַד אַל יַמְצִיאֵהוּ. חֶסֶד בוֹרְאֵהוּ",
   "note": "These are the last words of the letter, \"May his Creator grant him grace! May our lord never perish!\", read in reverse order. The word אַל, \"not\", which forward goes with \"perish\", now goes with \"grant\"."
  },
- "9": {
+ "13": {
   "he": "הַשָּׂר, בְּךָ ישֶׁר וְאֵין אִתָּךְ",
   "note": "The two lines of praise below are the same words, in reverse order, as the two lines of blame after them. Line 1 reversed is line 1 of the second poem, and line 2 reversed is its line 2."
  },
- "10": {
+ "14": {
   "he": "נִמְצָא בְךָ חֶסֶד",
-  "note": "Here חֶסֶד is read as disgrace (Lev 20:17), the same word that is \"kindness\" in the forward poem. שִׁמְצָה, \"taint\", is a rare word (Exod 32:25)."
+  "note": "Here חֶסֶד is read as disgrace (Lev 20:17), the same word that is \"grace\" in the forward poem. שִׁמְצָה, \"taint\", is a rare word (Exod 32:25)."
  },
- "11": {
+ "15": {
   "he": "מִבְּנֵי עֵבֶר וּמִבְּנֵי עֲרָב",
   "note": "A play on two words with nearly the same letters: עֵבֶר, Eber, the ancestor of the Hebrews, and עֲרָב, Arabia, the Arabs. The east and west of the line before are the Jews of the Islamic East and of Spain and the West."
  },
- "12": {
+ "16": {
   "he": "וּלְשׁוֹן הַקֹּדֶשׁ עֵרַב הַשְּׁנַיִם",
-  "note": "עֵרֶב is the woof of a fabric (שְׁתִי וָעֵרֶב, warp and woof, Lev 13:48). It is also a pun on עֲרָב, Arabic: the reader who knows both tongues has the whole fabric of both."
+  "note": "עֵרַב, \"has blended\", is a pun on עֲרָב, Arabia, and so Arabic. He who has blended the two tongues can also tell them apart, as the waters were divided in Gen 1:6. The letters can also be read עֵרֶב, the woof of a fabric (Lev 13:48)."
  },
- "13": {
+ "17": {
   "he": "אֲנִי חֶבֶר מְחַבֵּר הַתְּהִלּוֹת",
   "note": "A pun on the name: חֶבֶר (Ḥever) and מְחַבֵּר, composer, literally \"joiner\"."
  },
- "14": {
+ "18": {
   "he": "אֲחַבֵּר מִנְגִידֵי פִי בְרָכוֹת",
-  "note": "מִנְגִידֵי is read as \"for princes\" (מִן with נְגִידִים), in contrast with \"my foes\" in the second half. \"From the noble words of my mouth\" is also possible. The line is the gate in small: the same words bless and curse."
+  "note": "נְגִידִים are noble words, as in Prov 8:6; the word also means princes. The line is the gate in small: the same words bless and curse."
  },
- "15": {
+ "19": {
   "he": "הֲכִי תִיגַע וְלֹא תִגַּע",
   "note": "A pun that cannot be carried over: תִיגַע, you will toil, and תִגַּע, you will touch (reach). The next words are from Exod 20:23, the altar that may not be climbed by steps; here, do not climb to my rank."
  },
- "16": {
+ "20": {
   "he": "עַד צָעַק בֵּינֵינוּ עוֹרֵב הַפְּרִידָה",
   "note": "The raven of parting is the ghurāb al-bayn of Arabic poetry, the bird whose cry foretells the separation of friends."
  }
