@@ -1,14 +1,66 @@
 {
- "1": {"he": "וְרָתַמְתִּי פִּרְדֵי הַפְּרִידָה", "note": "A sound play: פִּרְדֵי (mules) and הַפְּרִידָה (parting) share the root letters פ־ר־ד."},
- "2": {"he": "הָאָרֶץ הֵאִירָה מֵהִלָּם", "note": "After Ezek 43:2 \"the earth shone with his glory\". מֵהִלָּם is read as \"from their halo\", from הלל \"to shine\" (compare Job 29:3 בְּהִלּוֹ נֵרוֹ, \"when his lamp shone\") and הִלָּה \"halo\"; the masculine ending \"their\" is as in עֲלֵיהֶם in the next line."},
- "3": {"he": "בִּלְחִי בְרֻדָּה", "note": "בָּרֹד is \"dappled\" (Gen 31:10) and בָּרָד is \"hail\". Read as a cheek white as hail; \"spotted\" (with a beauty mark) is also possible."},
- "4": {"he": "כְּנֹפֶת צוּף לְמַלְקוֹחַיִם", "note": "מַלְקוֹחַיִם is the jaws or palate (Ps 22:16). The drops from the teeth (the \"crystal\") are her saliva, sweet as honey from the comb (Prov 16:24 צוּף דְּבַשׁ)."},
- "5": {"he": "אֲשֶׁר הָפְכוּ הַשַּׁחַר שָׁחוֹר", "note": "A play on שַׁחַר (dawn) and שָׁחוֹר (black): the face is so bright that the dawn looks dark beside it."},
- "6": {"he": "כַּיּוֹם", "note": "Literally \"like the day\". Read as an echo of Mal 3:19 \"the day comes, burning like an oven\". It can also mean \"as this day\", that is, now."},
- "7": {"he": "מֵרִמּוֹנֵי הַסְּעִיפִים", "note": "סְעִיפִים are boughs or clefts. The \"pomegranates\" under the veils are probably the breasts (or the cheeks, as in Song 4:3); the exact image is uncertain."},
- "8": {"he": "וַתְּהִי לָהֶם לֶאוֹמֶנֶת", "note": "The words of Ruth 4:16 (\"and became his nurse\"). \"Them\" seems to be the stars: the soul is so high that it nurses the stars. The reference is uncertain."},
- "9": {"he": "כִּי אֵין זוּלָתִי לִגְאֹל", "note": "Ruth 4:4, the kinsman's right to redeem. Heman claims that the right to ask about every secret is his alone."},
- "10": {"he": "לְבָנָה כַלְּבָנָה", "note": "A play: לְבָנָה \"white\" (feminine adjective) and לְבָנָה \"the moon\" are written the same."},
- "11": {"he": "מִנֹּא אָמוֹן", "note": "No-amon (Nah 3:8) is Egyptian Thebes. Medieval Jewish writers often took it to be Alexandria."},
- "12": {"he": "וְצָעַנְתִּי מִצֹּעַן", "note": "A play on צֹעַן (Zoan, Tanis in Egypt) and the verb צען \"to move a tent, wander\" (Isa 33:20). The next pair plays the same way on נֹף (Noph, Memphis) and יְפֵה נוֹף (\"beautiful in height\", Mount Zion, Ps 48:3)."}
+ "1": {
+  "he": "וְרָתַמְתִּי פִּרְדֵי הַפְּרִידָה",
+  "note": "A sound play: פִּרְדֵי (mules) and הַפְּרִידָה (parting) share the root letters פ־ר־ד."
+ },
+ "2": {
+  "he": "הָאָרֶץ הֵאִירָה מֵהִלָּם",
+  "note": "After Ezek 43:2 \"the earth shone with his glory\". מֵהִלָּם is read as \"from their halo\", from הלל \"to shine\" (compare Job 29:3 בְּהִלּוֹ נֵרוֹ, \"when his lamp shone\") and הִלָּה \"halo\"; the masculine ending \"their\" is as in עֲלֵיהֶם in the next line."
+ },
+ "3": {
+  "he": "בִּלְחִי בְרֻדָּה",
+  "note": "בָּרֹד is \"dappled\" (Gen 31:10) and בָּרָד is \"hail\". Read as a cheek white as hail; \"spotted\" (with a beauty mark) is also possible."
+ },
+ "4": {
+  "he": "כְּנֹפֶת צוּף לְמַלְקוֹחַיִם",
+  "note": "מַלְקוֹחַיִם is the jaws or palate (Ps 22:16). The drops from the teeth (the \"crystal\") are her saliva, sweet as honey from the comb (Prov 16:24 צוּף דְּבַשׁ)."
+ },
+ "5": {
+  "he": "אֲשֶׁר הָפְכוּ הַשַּׁחַר שָׁחוֹר",
+  "note": "A play on שַׁחַר (dawn) and שָׁחוֹר (black): the face is so bright that the dawn looks dark beside it."
+ },
+ "6": {
+  "he": "וְרוּחִי אֲשֶׁר חִבַּלְתֶּן",
+  "note": "So the vowels of the source text (compare Job 17:1, \"my spirit is broken\", with the same verb). The same letters can also be read \"which you have taken in pledge\", which goes well with \"give back\" in the line before: Ezek 33:15 has the pledge beside the robbery."
+ },
+ "7": {
+  "he": "כַּיּוֹם",
+  "note": "Literally \"like the day\". Read as an echo of Mal 3:19 \"the day comes, burning like an oven\". It can also mean \"as this day\", that is, now."
+ },
+ "8": {
+  "he": "מֵרִמּוֹנֵי הַסְּעִיפִים",
+  "note": "סְעִיפִים are boughs or clefts. The \"pomegranates\" under the veils are probably the breasts (or the cheeks, as in Song 4:3); the exact image is uncertain."
+ },
+ "9": {
+  "he": "וַתְּהִי לָהֶם לֶאוֹמֶנֶת",
+  "note": "The words of Ruth 4:16 (\"and became his nurse\"). \"Them\" seems to be the stars: the soul is so high that it nurses the stars. The reference is uncertain."
+ },
+ "10": {
+  "he": "כִּי אֵין זוּלָתִי לִגְאֹל",
+  "note": "Ruth 4:4, the kinsman's right to redeem. Heman claims that the right to ask about every secret is his alone."
+ },
+ "11": {
+  "he": "לְבָנָה כַלְּבָנָה",
+  "note": "A play: לְבָנָה \"white\" (feminine adjective) and לְבָנָה \"the moon\" are written the same."
+ },
+ "12": {
+  "he": "וְרֻקָּהּ",
+  "note": "The source text (Project Ben-Yehuda) has וְרֻקָּה, without the dot in the last letter. Corrected to וְרֻקָּהּ, \"and her spittle\"; the edition of Lagarde (1883) prints it so, with the vowel letter: ורוקהּ."
+ },
+ "13": {
+  "he": "מִנֹּא אָמוֹן",
+  "note": "No-amon (Nah 3:8) is Egyptian Thebes. Medieval Jewish writers often took it to be Alexandria."
+ },
+ "14": {
+  "he": "וְצָעַנְתִּי מִצֹּעַן",
+  "note": "A play on צֹעַן (Zoan, Tanis in Egypt) and the verb צען \"to move a tent, wander\" (Isa 33:20). The next pair plays the same way on נֹף (Noph, Memphis) and יְפֵה נוֹף (\"beautiful in height\", Mount Zion, Ps 48:3)."
+ },
+ "15": {
+  "he": "צִבְאוֹת אַהֲבָתִי",
+  "note": "A pun: the word can also be read \"the gazelles of my love\"; the oath to the daughters of Jerusalem in Song 2:7 is sworn by the gazelles."
+ },
+ "16": {
+  "he": "נֶעֱזָב",
+  "note": "The source text (Project Ben-Yehuda) has נֶעֱצָב, \"grieved\". Corrected to נֶעֱזָב, \"abandoned\", the word in the editions of Lagarde (1883) and Kaminka (1899)."
+ }
 }
