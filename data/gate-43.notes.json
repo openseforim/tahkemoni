@@ -1,7 +1,26 @@
 {
- "1": {"he": "וְהַאֲזִינוּ נְגִידֵי שִׂכְלִי", "note": "Literally \"princes of my mind\". The suffix seems to serve the rhyme with לִי in the line before; read as an address to the wise among the hearers."},
- "2": {"he": "וּמִתַּחַת לְזֵרוֹ", "note": "זֵר is the raised rim or border of a vessel (Exod 25:11). The earth lies inside the sea's rim as in a basin. The image is uncertain."},
- "3": {"he": "אֲשֶׁר יֶהְגֶּה בְךָ", "note": "הגה usually means \"murmur, meditate\"; here it seems to mean being moved or driven on the sea (compare Isa 27:8, Prov 25:4). \"Moans upon you\" is also possible."},
- "4": {"he": "צוֹרְרֵיהֶם אָמְרוּ אַיָּם", "note": "אַיָּם \"where are they?\" The word sounds like יָם (sea), the rhyme word of the next line. Possibly the foes' boast of Exod 15:9."},
- "5": {"he": "עָשׂוּ זִקְנֵיהֶם שָׁלוֹם בֵּינֵיהֶם", "note": "The text does not say who the \"elders\" of the sea and the land are."}
+ "1": {
+  "he": "יִקְדַּח",
+  "note": "The source text (Project Ben-Yehuda) has יָקְדָה, \"burned\", with the fire as subject. Corrected to יִקְדַּח, \"kindles\" (cf. Isa 64:1), the word in the edition of Lagarde (1883); in Kaminka (1899) the last letter is also ח, but the letter before it is not clear (ד or ר). The verb of the next line has the same form, with the man as subject."
+ },
+ "2": {
+  "he": "וְהַאֲזִינוּ נְגִידֵי שִׂכְלִי",
+  "note": "נְגִידֵי שִׂכְלִי is read here as \"the noble words of my mind\", after Prov 8:6 שִׁמְעוּ כִּי נְגִידִים אֲדַבֵּר, \"Hear, for I will speak noble things\"; gate 8 has נְגִידֵי פִי, \"the noble words of my mouth\". An address to the hearers, \"you princes of reason\", is also possible."
+ },
+ "3": {
+  "he": "וּמִתַּחַת לְזֵרוֹ",
+  "note": "The words מִתַּחַת לְזֵרוֹ are from Exod 30:4, where זֵר is the raised border round the altar of incense. Here the earth seems to lie inside the sea's rim as in a basin. The image is uncertain."
+ },
+ "4": {
+  "he": "אֲשֶׁר יַחֲנֶה בְךָ",
+  "note": "The source text (Project Ben-Yehuda) has יֶהְגֶּה, which usually means \"murmur, meditate\" and gives no clear sense here. Corrected to יַחֲנֶה, \"camps\", the word in the editions of Lagarde (1883) and Kaminka (1899); it is parallel to \"dwells\" in the next line."
+ },
+ "5": {
+  "he": "צוֹרְרֵיהֶם אָמְרוּ אַיָּם",
+  "note": "אַיָּם \"where are they?\" The word sounds like יָם (sea), the rhyme word of the next line. Possibly the foes' boast of Exod 15:9."
+ },
+ "6": {
+  "he": "עָשׂוּ זִקְנֵיהֶם שָׁלוֹם בֵּינֵיהֶם",
+  "note": "The text does not say who the \"elders\" of the sea and the land are."
+ }
 }
