@@ -1,13 +1,58 @@
 {
- "1": {"he": "ויהי כאשר כבודי ננער", "note": "Literally \"when my glory was shaken out\" (compare Neh 5:13 נָעוּר). It may mean that his honor was roused, that is, when he set out. Uncertain."},
- "2": {"he": "וירד יהודה מאת אחיו", "note": "Gen 38:1, of the patriarch Judah. Here it points to the author, Judah al-Ḥarizi, who left Spain for the East."},
- "3": {"he": "מקום נקרא שמו (נהר) סמרא", "note": "Kaminka prints \"river\" in parentheses. Ahava is the river where Ezra gathered the exiles (Ezra 8:15, 21); the author identifies it with this place."},
- "4": {"he": "ורחוק משם כפי שלש פרסאות", "note": "The print can also be read בפי. Read כפי, \"about\". A parasang is a Persian measure of distance."},
- "5": {"he": "אל המקום אשר הכין לו", "note": "It is not clear who prepared the place: the people or God."},
- "6": {"he": "יאמרו כי הארץ ההיא האל כל שוכניה הברית", "note": "Kaminka prints האל, which does not make sense here. Translated as if the text said that the dwellers broke (הפרו) the covenant (compare Isa 24:5), like Sodom; the next line (Isa 34:9) speaks of pitch and brimstone."},
- "7": {"he": "עד שאלה מנהו כסות עינים", "note": "Gen 20:16 \"a covering of the eyes\". Here it seems to say that the sun borrowed its light from the light over the grave. Uncertain."},
- "8": {"he": "הלב אשר השכינה בו תהי", "note": "The print has הלב, \"the heart\". The line is unclear; perhaps a misprint."},
- "9": {"he": "נפשך בכס יה", "note": "The print looks like בכם; in this print ס and ם are hard to tell apart. Read כס יה, \"the throne of Yah\" (Exod 17:16)."},
- "10": {"he": "לא נס הדר לחך", "note": "Deut 34:7, said of Moses: \"his vigor had not fled\". The print looks like נם; read נס. Here it means that his body did not decay."},
- "11": {"he": "ואריה לי[מין גם]", "note": "The words in brackets are added by Kaminka to complete the line. Ezek 1:10: the faces of a man and a lion on the right, an ox on the left, and an eagle."}
+ "1": {
+  "he": "ויהי כאשר כבודי ננער",
+  "note": "Literally \"when my glory was shaken out\" (compare Neh 5:13 נָעוּר). It may mean that his honor was roused, that is, when he set out. Uncertain. The edition of Lagarde (1883) has הייתי נצער, which is not clear either."
+ },
+ "2": {
+  "he": "וירד יהודה מאת אחיו",
+  "note": "Gen 38:1, of the patriarch Judah. Here it points to the author, Judah al-Ḥarizi, who left Spain for the East."
+ },
+ "3": {
+  "he": "לארץ הצבי",
+  "note": "A pun: צבי is both \"gazelle\", in the line before, and \"beauty\". \"The land of beauty\" in Dan 11:16 is the Land of Israel."
+ },
+ "4": {
+  "he": "מקום נקרא שמו (נהר) סמרא",
+  "note": "Kaminka prints \"river\" in parentheses. The edition of Lagarde (1883) has the word in the next line: \"and in Hebrew it is called the river Ahava\". Ahava is the river where Ezra gathered the exiles (Ezra 8:15, 21); the author identifies it with this place."
+ },
+ "5": {
+  "he": "ורחוק משם כפי שלש פרסאות",
+  "note": "The print can also be read בפי. Read כפי, \"about\". A parasang is a Persian measure of distance."
+ },
+ "6": {
+  "he": "אל המקום אשר הכין לו",
+  "note": "It is not clear who prepared the place. The words recall the Ark: it went \"by way of its own territory\" (1 Sam 6:9), and David prepared a place for it (1 Chr 15:3). The word for Ezra's coffin above, אָרוֹן, is also the word for the Ark."
+ },
+ "7": {
+  "he": "האל כל שוכניה הכרית",
+  "note": "Kaminka prints הברית, \"the covenant\", which leaves the sentence without a verb. Corrected to הכרית, \"cut off\", the word in the edition of Lagarde (1883). The next line (Isa 34:9) speaks of pitch and brimstone."
+ },
+ "8": {
+  "he": "נוה מחנים",
+  "note": "Mahanaim, \"two camps\", is the name that Jacob gave to the place where the angels of God met him (Gen 32:2–3)."
+ },
+ "9": {
+  "he": "עד שאלה מנהו כסות עינים",
+  "note": "Gen 20:16 \"a covering of the eyes\". Here it seems to say that the sun borrowed its light from the light over the grave. Uncertain."
+ },
+ "10": {
+  "he": "כשחק",
+  "note": "Kaminka prints בשחק, 'in the sky'. Corrected to כשחק, 'like the sky', the word in the edition of Lagarde (1883); it is parallel to 'like the body'."
+ },
+ "11": {
+  "he": "הלב אשר השכינה שכנה בו תהי",
+  "note": "Kaminka leaves out שכנה, \"has dwelt\", which the meter needs. Added from the edition of Lagarde (1883)."
+ },
+ "12": {
+  "he": "נפשך בכס יה",
+  "note": "The print looks like בכם; in this print ס and ם are hard to tell apart. Read כס יה, \"the throne of Yah\" (Exod 17:16), as in the edition of Lagarde (1883)."
+ },
+ "13": {
+  "he": "לא נס הדר לחך",
+  "note": "Deut 34:7, said of Moses: \"his vigor had not fled\". The print looks like נם; read נס, as in the edition of Lagarde (1883). Here it means that his body did not decay."
+ },
+ "14": {
+  "he": "ואריה לי[מין גם]",
+  "note": "The words in brackets are added by Kaminka to complete the line; the edition of Lagarde (1883) has them too. Ezek 1:10: the faces of a man and a lion on the right, an ox on the left, and an eagle."
+ }
 }
